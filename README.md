@@ -86,11 +86,10 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `community/sharktide/inferenceport-ai-image-ultra 💎`
   * `community/sharktide/inferenceport-ai-lightning-image-plus`
   * `community/sharktide/inferenceport-ai-lightning-image-turbo`
-  * `community/tomdacatto/gpt-image-2.5-sunburst`
   * `community/tomdacatto/grok-imagine-2 💎`
   * `community/tomdacatto/grok-imagine-2-quest`
+  * `community/tomdacatto/nano-banana`
   * `community/vendouple/anima 💎`
-  * `community/vendouple/uncensored-image-v2 💎`
   * `flux`
   * `flux-2-flex`
   * `flux-2-pro 💎`
@@ -205,12 +204,11 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `stability-ai/stable-diffusion-3.5-large 💎`
   * `stability-ai/stable-image-core 💎`
   * `stable-image-core 💎`
-  * `tomdacatto/gpt-image-2.5-sunburst`
   * `tomdacatto/grok-imagine-2 💎`
   * `tomdacatto/grok-imagine-2-quest`
+  * `tomdacatto/nano-banana`
   * `tongyi-mai/z-image-turbo`
   * `vendouple/anima 💎`
-  * `vendouple/uncensored-image-v2 💎`
   * `wan-image 💎`
   * `wan-image-pro 💎`
   * `wan-img 💎`
@@ -310,15 +308,13 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
 * **Supported Models:**
   * `AkshayCoder48/chatgpt`
   * `AkshayCoder48/chatgpt-search`
-  * `AkshayCoder48/claude`
   * `AkshayCoder48/claude-fable-5`
   * `AkshayCoder48/claude-opus-4-8`
   * `AkshayCoder48/claude-opus-5`
-  * `AkshayCoder48/claude-search`
   * `AkshayCoder48/claude-sonnet-5`
   * `AkshayCoder48/code-pair 💎`
   * `AkshayCoder48/codestral-latest`
-  * `AkshayCoder48/deepseek`
+  * `AkshayCoder48/deepseek-search`
   * `AkshayCoder48/deepseek-v4-pro`
   * `AkshayCoder48/free-clips 💎`
   * `AkshayCoder48/free-voice 💎`
@@ -328,31 +324,15 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `AkshayCoder48/gpt-5-6-luna`
   * `AkshayCoder48/gpt-5.4-mini-no-login`
   * `AkshayCoder48/gpt-5.6-sol`
-  * `AkshayCoder48/gpt-o4-mini-no-login`
   * `AkshayCoder48/grok-4-3`
   * `AkshayCoder48/grok-4-6`
-  * `AkshayCoder48/grok-search`
-  * `AkshayCoder48/kilo-auto-small`
   * `AkshayCoder48/kimi-k3`
   * `AkshayCoder48/lfm-7b`
-  * `AkshayCoder48/meta`
-  * `AkshayCoder48/meta-search`
-  * `AkshayCoder48/perplexity`
-  * `AkshayCoder48/perplexity-search`
   * `AkshayCoder48/prompt-to-art 💎`
   * `AkshayCoder48/qwen`
   * `AkshayCoder48/qwen3-coder-480b`
   * `AkshayCoder48/researcher 💎`
-  * `Bakhshi7889/gemma-4-31b-it`
   * `Bakhshi7889/step-5-preview`
-  * `Brybod123/bryllm-deepseek-coder-v2`
-  * `Brybod123/bryllm-deepseek-r1-8b`
-  * `Brybod123/bryllm-gpt-oss-20b`
-  * `Brybod123/bryllm-nemotron-cascade-2`
-  * `Brybod123/bryllm-nemotron-nano-30b`
-  * `Brybod123/bryllm-north-mini-code`
-  * `Brybod123/bryllm-qwen3-coder-30b`
-  * `Brybod123/bryllm-qwen35-08b`
   * `Catniti/agnes-3.0-flash`
   * `Catniti/catniti-ai-agent`
   * `Catniti/gemini-4-carbon 💎`
@@ -360,23 +340,20 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `Catniti/hy4-flash 💎`
   * `Catniti/inkling-2-mini 💎`
   * `Catniti/nemotron-3.5-lightning`
-  * `Circuit-Overtime/OreoLook`
   * `CloudCompile/Deepseek-v4.1-flash-1017`
   * `CloudCompile/fusion-exp`
+  * `CloudCompile/fusion-exp-free`
   * `Creatneworld/catgpt-comic 💎`
   * `Creatneworld/lamplighter 💎`
   * `Creatneworld/pen`
   * `Creatneworld/sirius-elevator-descent 💎`
-  * `Davizigjojo/FreeLLMAPI`
   * `Davizigjojo/blazerrouter`
   * `Davizigjojo/orchestration-agent`
   * `Derlifed/retail-fastfood-interview-coach`
   * `Guest453/idea-judge`
   * `Guest453/show-your-work`
   * `Lorodn4x/deepseek-v4-pro 💎`
-  * `MarcosFRG/deepseek-v3.2`
   * `MarcosFRG/deepseek-v4.1-flash-1017:paid 💎`
-  * `MarcosFRG/gemini-3-flash-preview:paid 💎`
   * `MarcosFRG/gemma-4-31b:paid 💎`
   * `MarcosFRG/glm-5.3-flash`
   * `MarcosFRG/glm-5.3-flash:paid 💎`
@@ -474,15 +451,13 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `command-a-plus-05-2026 💎`
   * `community/AkshayCoder48/chatgpt`
   * `community/AkshayCoder48/chatgpt-search`
-  * `community/AkshayCoder48/claude`
   * `community/AkshayCoder48/claude-fable-5`
   * `community/AkshayCoder48/claude-opus-4-8`
   * `community/AkshayCoder48/claude-opus-5`
-  * `community/AkshayCoder48/claude-search`
   * `community/AkshayCoder48/claude-sonnet-5`
   * `community/AkshayCoder48/code-pair 💎`
   * `community/AkshayCoder48/codestral-latest`
-  * `community/AkshayCoder48/deepseek`
+  * `community/AkshayCoder48/deepseek-search`
   * `community/AkshayCoder48/deepseek-v4-pro`
   * `community/AkshayCoder48/free-clips 💎`
   * `community/AkshayCoder48/free-voice 💎`
@@ -492,31 +467,15 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/AkshayCoder48/gpt-5-6-luna`
   * `community/AkshayCoder48/gpt-5.4-mini-no-login`
   * `community/AkshayCoder48/gpt-5.6-sol`
-  * `community/AkshayCoder48/gpt-o4-mini-no-login`
   * `community/AkshayCoder48/grok-4-3`
   * `community/AkshayCoder48/grok-4-6`
-  * `community/AkshayCoder48/grok-search`
-  * `community/AkshayCoder48/kilo-auto-small`
   * `community/AkshayCoder48/kimi-k3`
   * `community/AkshayCoder48/lfm-7b`
-  * `community/AkshayCoder48/meta`
-  * `community/AkshayCoder48/meta-search`
-  * `community/AkshayCoder48/perplexity`
-  * `community/AkshayCoder48/perplexity-search`
   * `community/AkshayCoder48/prompt-to-art 💎`
   * `community/AkshayCoder48/qwen`
   * `community/AkshayCoder48/qwen3-coder-480b`
   * `community/AkshayCoder48/researcher 💎`
-  * `community/Bakhshi7889/gemma-4-31b-it`
   * `community/Bakhshi7889/step-5-preview`
-  * `community/Brybod123/bryllm-deepseek-coder-v2`
-  * `community/Brybod123/bryllm-deepseek-r1-8b`
-  * `community/Brybod123/bryllm-gpt-oss-20b`
-  * `community/Brybod123/bryllm-nemotron-cascade-2`
-  * `community/Brybod123/bryllm-nemotron-nano-30b`
-  * `community/Brybod123/bryllm-north-mini-code`
-  * `community/Brybod123/bryllm-qwen3-coder-30b`
-  * `community/Brybod123/bryllm-qwen35-08b`
   * `community/Catniti/agnes-3.0-flash`
   * `community/Catniti/catniti-ai-agent`
   * `community/Catniti/gemini-4-carbon 💎`
@@ -524,23 +483,20 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/Catniti/hy4-flash 💎`
   * `community/Catniti/inkling-2-mini 💎`
   * `community/Catniti/nemotron-3.5-lightning`
-  * `community/Circuit-Overtime/OreoLook`
   * `community/CloudCompile/Deepseek-v4.1-flash-1017`
   * `community/CloudCompile/fusion-exp`
+  * `community/CloudCompile/fusion-exp-free`
   * `community/Creatneworld/catgpt-comic 💎`
   * `community/Creatneworld/lamplighter 💎`
   * `community/Creatneworld/pen`
   * `community/Creatneworld/sirius-elevator-descent 💎`
-  * `community/Davizigjojo/FreeLLMAPI`
   * `community/Davizigjojo/blazerrouter`
   * `community/Davizigjojo/orchestration-agent`
   * `community/Derlifed/retail-fastfood-interview-coach`
   * `community/Guest453/idea-judge`
   * `community/Guest453/show-your-work`
   * `community/Lorodn4x/deepseek-v4-pro 💎`
-  * `community/MarcosFRG/deepseek-v3.2`
   * `community/MarcosFRG/deepseek-v4.1-flash-1017:paid 💎`
-  * `community/MarcosFRG/gemini-3-flash-preview:paid 💎`
   * `community/MarcosFRG/gemma-4-31b:paid 💎`
   * `community/MarcosFRG/glm-5.3-flash`
   * `community/MarcosFRG/glm-5.3-flash:paid 💎`
@@ -592,8 +548,10 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/chigwell/minimax-m3 💎`
   * `community/danhquach/bug-report-writer`
   * `community/danhquach/prompt-enhancer`
+  * `community/fabricetayou/fabel`
   * `community/fabricetayou/pica`
   * `community/fadyabohamza-netizen/frugal`
+  * `community/gggff123/Gemini-3.7-Flash`
   * `community/iotserver24/glm-5.3 💎`
   * `community/iotserver24/gpt-5-6-sol`
   * `community/iotserver24/kimi-k3 💎`
@@ -628,8 +586,10 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/rekty/towers-verdant-analytics`
   * `community/scriptsnsenses-sys/converse-1.3:free`
   * `community/scriptsnsenses-sys/converse-1.4:free`
+  * `community/scriptsnsenses-sys/deepseek-v4-flash-0731`
   * `community/scriptsnsenses-sys/deepseek-v4.1-flash-1017`
   * `community/scriptsnsenses-sys/gpt-6-luna:free`
+  * `community/scriptsnsenses-sys/minimax-m3.1-flash-free`
   * `community/sharktide/3D-agent`
   * `community/sharktide/azure-gpt-5.4-nano`
   * `community/sharktide/azure-mistral-large-4:azure:data-zone 💎`
@@ -645,13 +605,13 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/sharktide/inferenceport-ai-minimax-m3 💎`
   * `community/sharktide/inferenceport-ai-qwen-3.8-27b 💎`
   * `community/sharktide/inferenceport.ai-gpt-oss-20b`
+  * `community/skullcrushercmd/gemini-3.1-pro-preview`
   * `community/smplstuff/title-generator`
   * `community/solarnode-developement/M3`
   * `community/timemachine-studio/mercury2`
   * `community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B 💎`
   * `community/tomdacatto/Qwen3.8-27B-Uncensored 💎`
   * `community/tomdacatto/gemini-3-8-flash 💎`
-  * `community/tomdacatto/gemma-4-31B-it-uncensored 💎`
   * `community/tomdacatto/gotcha-scout`
   * `community/tomdacatto/kimi-k3.1-pro 💎`
   * `community/tomdacatto/llama-3.1-8B`
@@ -664,8 +624,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/tomdacatto/tower-tidewatch`
   * `community/vendouple/claude-opus-5.5:stable 💎`
   * `community/vendouple/claude-sonnet-5.5:stable 💎`
-  * `community/vendouple/deepseek-v4.1-flash-1017`
-  * `community/vendouple/gpt-6-luna`
   * `community/vendouple/gpt-6-luna:stable 💎`
   * `community/vendouple/gpt-6.1-sol`
   * `community/vendouple/gpt-6.1-sol:stable 💎`
@@ -702,6 +660,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `deepseek/deepseek-v4-pro 💎`
   * `deepseek/deepseek-v4.1-flash`
   * `deepseek/deepseek-v4.1-flash-1017`
+  * `fabricetayou/fabel`
   * `fabricetayou/pica`
   * `fadyabohamza-netizen/frugal`
   * `gemini 💎`
@@ -737,6 +696,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `gemma-4-31b 💎`
   * `gemma-4-31b-it 💎`
   * `gemma-large 💎`
+  * `gggff123/Gemini-3.7-Flash`
   * `glm 💎`
   * `glm-5.2 💎`
   * `glm-5.3`
@@ -1031,8 +991,10 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `respan/span-01-lite`
   * `scriptsnsenses-sys/converse-1.3:free`
   * `scriptsnsenses-sys/converse-1.4:free`
+  * `scriptsnsenses-sys/deepseek-v4-flash-0731`
   * `scriptsnsenses-sys/deepseek-v4.1-flash-1017`
   * `scriptsnsenses-sys/gpt-6-luna:free`
+  * `scriptsnsenses-sys/minimax-m3.1-flash-free`
   * `sharktide/3D-agent`
   * `sharktide/azure-gpt-5.4-nano`
   * `sharktide/azure-mistral-large-4:azure:data-zone 💎`
@@ -1048,6 +1010,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `sharktide/inferenceport-ai-minimax-m3 💎`
   * `sharktide/inferenceport-ai-qwen-3.8-27b 💎`
   * `sharktide/inferenceport.ai-gpt-oss-20b`
+  * `skullcrushercmd/gemini-3.1-pro-preview`
   * `smplstuff/title-generator`
   * `solarnode-developement/M3`
   * `sonar 💎`
@@ -1077,7 +1040,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `tomdacatto/Humanish-Roleplay-Llama-3.1-8B 💎`
   * `tomdacatto/Qwen3.8-27B-Uncensored 💎`
   * `tomdacatto/gemini-3-8-flash 💎`
-  * `tomdacatto/gemma-4-31B-it-uncensored 💎`
   * `tomdacatto/gotcha-scout`
   * `tomdacatto/kimi-k3.1-pro 💎`
   * `tomdacatto/llama-3.1-8B`
@@ -1094,8 +1056,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `upstage/solar-mini-4-5 💎`
   * `vendouple/claude-opus-5.5:stable 💎`
   * `vendouple/claude-sonnet-5.5:stable 💎`
-  * `vendouple/deepseek-v4.1-flash-1017`
-  * `vendouple/gpt-6-luna`
   * `vendouple/gpt-6-luna:stable 💎`
   * `vendouple/gpt-6.1-sol`
   * `vendouple/gpt-6.1-sol:stable 💎`
