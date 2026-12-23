@@ -91,7 +91,6 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `community/tomdacatto/grok-imagine-2 💎`
   * `community/tomdacatto/grok-imagine-2-quest`
   * `community/vendouple/anima 💎`
-  * `community/vendouple/uncensored-image-v2 💎`
   * `flux`
   * `flux-2-flex`
   * `flux-2-pro 💎`
@@ -204,6 +203,7 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `sharktide/inferenceport-ai-image-ultra 💎`
   * `sharktide/inferenceport-ai-lightning-image-plus`
   * `sharktide/inferenceport-ai-lightning-image-turbo`
+  * `sourceful/riverflow-v2.7-pro 💎`
   * `stability-ai/stable-diffusion-3.5-large 💎`
   * `stability-ai/stable-image-core 💎`
   * `stable-image-core 💎`
@@ -211,7 +211,6 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `tomdacatto/grok-imagine-2-quest`
   * `tongyi-mai/z-image-turbo`
   * `vendouple/anima 💎`
-  * `vendouple/uncensored-image-v2 💎`
   * `wan-image 💎`
   * `wan-image-pro 💎`
   * `wan-img 💎`
@@ -244,6 +243,7 @@ Generates high-quality AI video.
   * `bytedance/seedance-2.5 💎`
   * `bytedance/seedance-2.5-flash 💎`
   * `bytedance/seedance-2.6 💎`
+  * `bytedance/seedance-2.6-flash 💎`
   * `google/gemini-omni-1.2-flash 💎`
   * `google/veo-3.1-fast 💎`
   * `grok-imagine-video 💎`
@@ -330,10 +330,9 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `AkshayCoder48/kimi-k3`
   * `AkshayCoder48/prompt-to-art 💎`
   * `AkshayCoder48/qwen3-coder-480b`
+  * `Brybod123/bryllm-granite-4.2`
   * `Brybod123/bryllm-granite31-moe`
-  * `Brybod123/bryllm-nemotron-lightning`
   * `Brybod123/bryllm-nemotron-nano-4b`
-  * `Brybod123/bryllm-qwen35-08b`
   * `Brybod123/bryllm-qwen35-2b`
   * `Catniti/agnes-3.0-flash`
   * `Catniti/catniti-ai-agent`
@@ -352,11 +351,11 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `Guest453/show-your-work`
   * `Lorodn4x/deepseek-v4-pro 💎`
   * `MarcosFRG/deepseek-v4.1-flash-1017:paid 💎`
-  * `MarcosFRG/gemma-4-31b`
   * `MarcosFRG/gemma-4-31b:paid 💎`
   * `MarcosFRG/glm-5.3-flash`
   * `MarcosFRG/glm-5.3-flash:paid 💎`
   * `MarcosFRG/qwen3.8-27b:paid 💎`
+  * `MarcosFRG/qwen4-35b-a3b 💎`
   * `Marcus-Mok-GH/pt-copperline`
   * `Marcus-Mok-GH/pt-emberforge`
   * `Marcus-Mok-GH/pt-fieldnote`
@@ -370,7 +369,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `Marcus-Mok-GH/pt-tidepool`
   * `Saauf/grok-4.20-fast`
   * `Saauf/laguna-xs-2.1`
-  * `Saauf/llama3.1-8B:ultrafast`
   * `Saauf/nemotron-3-ultra`
   * `Saauf/nemotron-3.5-lightning`
   * `YoannDev90/qwen3.7-flash`
@@ -466,10 +464,9 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/AkshayCoder48/kimi-k3`
   * `community/AkshayCoder48/prompt-to-art 💎`
   * `community/AkshayCoder48/qwen3-coder-480b`
+  * `community/Brybod123/bryllm-granite-4.2`
   * `community/Brybod123/bryllm-granite31-moe`
-  * `community/Brybod123/bryllm-nemotron-lightning`
   * `community/Brybod123/bryllm-nemotron-nano-4b`
-  * `community/Brybod123/bryllm-qwen35-08b`
   * `community/Brybod123/bryllm-qwen35-2b`
   * `community/Catniti/agnes-3.0-flash`
   * `community/Catniti/catniti-ai-agent`
@@ -488,11 +485,11 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/Guest453/show-your-work`
   * `community/Lorodn4x/deepseek-v4-pro 💎`
   * `community/MarcosFRG/deepseek-v4.1-flash-1017:paid 💎`
-  * `community/MarcosFRG/gemma-4-31b`
   * `community/MarcosFRG/gemma-4-31b:paid 💎`
   * `community/MarcosFRG/glm-5.3-flash`
   * `community/MarcosFRG/glm-5.3-flash:paid 💎`
   * `community/MarcosFRG/qwen3.8-27b:paid 💎`
+  * `community/MarcosFRG/qwen4-35b-a3b 💎`
   * `community/Marcus-Mok-GH/pt-copperline`
   * `community/Marcus-Mok-GH/pt-emberforge`
   * `community/Marcus-Mok-GH/pt-fieldnote`
@@ -506,7 +503,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/Marcus-Mok-GH/pt-tidepool`
   * `community/Saauf/grok-4.20-fast`
   * `community/Saauf/laguna-xs-2.1`
-  * `community/Saauf/llama3.1-8B:ultrafast`
   * `community/Saauf/nemotron-3-ultra`
   * `community/Saauf/nemotron-3.5-lightning`
   * `community/YoannDev90/qwen3.7-flash`
@@ -583,6 +579,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/tomdacatto/gotcha-scout`
   * `community/tomdacatto/kimi-k3.1-pro 💎`
   * `community/tomdacatto/llama-3.1-8B`
+  * `community/tomdacatto/tiered-health-router`
   * `community/tomdacatto/tower-fieldnotes`
   * `community/tomdacatto/tower-kitchen-table`
   * `community/tomdacatto/tower-lumen-repairs`
@@ -593,7 +590,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/tomdacatto/tower-tidewatch`
   * `community/vendouple/claude-opus-5.5:stable 💎`
   * `community/vendouple/claude-sonnet-5.5:stable 💎`
-  * `community/vendouple/deepseek-v4.1-flash-1214`
+  * `community/vendouple/glm-5.3-flash`
   * `community/vendouple/gpt-6-luna:stable 💎`
   * `community/vendouple/gpt-6.1-sol`
   * `community/vendouple/gpt-6.1-sol:stable 💎`
@@ -673,6 +670,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `google/gemini-4-neon 💎`
   * `google/gemini-decision-1 💎`
   * `google/gemini-decision-2 💎`
+  * `google/gemini-helium 💎`
   * `google/gemma-4-26b-a4b-it 💎`
   * `google/gemma-4-31b-it 💎`
   * `google/gemma-4-31b-it:turbo 💎`
@@ -990,6 +988,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `tomdacatto/gotcha-scout`
   * `tomdacatto/kimi-k3.1-pro 💎`
   * `tomdacatto/llama-3.1-8B`
+  * `tomdacatto/tiered-health-router`
   * `tomdacatto/tower-fieldnotes`
   * `tomdacatto/tower-kitchen-table`
   * `tomdacatto/tower-lumen-repairs`
@@ -1005,7 +1004,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `upstage/solar-mini-4-5 💎`
   * `vendouple/claude-opus-5.5:stable 💎`
   * `vendouple/claude-sonnet-5.5:stable 💎`
-  * `vendouple/deepseek-v4.1-flash-1214`
+  * `vendouple/glm-5.3-flash`
   * `vendouple/gpt-6-luna:stable 💎`
   * `vendouple/gpt-6.1-sol`
   * `vendouple/gpt-6.1-sol:stable 💎`
