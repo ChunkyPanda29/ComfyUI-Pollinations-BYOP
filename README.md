@@ -54,7 +54,6 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `chigwell/gemini-3.0-pro-image 💎`
   * `chigwell/gemini-3.1-flash-image 💎`
   * `chigwell/gemini-nano-banana-2.1 💎`
-  * `chigwell/gpt-image-2 💎`
   * `chigwell/gpt-image-2.5 💎`
   * `chigwell/gpt-image-2.6 💎`
   * `chigwell/qwen-image-3 💎`
@@ -67,7 +66,6 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `community/chigwell/gemini-3.0-pro-image 💎`
   * `community/chigwell/gemini-3.1-flash-image 💎`
   * `community/chigwell/gemini-nano-banana-2.1 💎`
-  * `community/chigwell/gpt-image-2 💎`
   * `community/chigwell/gpt-image-2.5 💎`
   * `community/chigwell/gpt-image-2.6 💎`
   * `community/chigwell/qwen-image-3 💎`
@@ -90,6 +88,7 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `community/sharktide/inferenceport-ai-lightning-image-turbo`
   * `community/tomdacatto/grok-imagine-2 💎`
   * `community/vendouple/anima 💎`
+  * `community/vendouple/animagine`
   * `flux`
   * `flux-2-flex`
   * `flux-2-pro 💎`
@@ -209,6 +208,7 @@ Generates high-fidelity images directly to a ComfyUI `IMAGE` tensor.
   * `tomdacatto/grok-imagine-2 💎`
   * `tongyi-mai/z-image-turbo`
   * `vendouple/anima 💎`
+  * `vendouple/animagine`
   * `wan-image 💎`
   * `wan-image-pro 💎`
   * `wan-img 💎`
@@ -310,13 +310,13 @@ Generates high-quality AI video.
 ### 3. 🌸🤖 Pollinations Text Gen (BYOP)
 Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting inside your workflow.
 * **Supported Models:**
+  * `AkshayCoder48/chat-model-reasoning`
   * `AkshayCoder48/claude-fable-5`
   * `AkshayCoder48/claude-opus-4-8`
   * `AkshayCoder48/claude-opus-5`
+  * `AkshayCoder48/claude-search`
   * `AkshayCoder48/claude-sonnet-5`
   * `AkshayCoder48/code-pair 💎`
-  * `AkshayCoder48/codestral-latest`
-  * `AkshayCoder48/deepseek-search`
   * `AkshayCoder48/deepseek-v4-pro`
   * `AkshayCoder48/free-clips 💎`
   * `AkshayCoder48/free-voice 💎`
@@ -324,19 +324,20 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `AkshayCoder48/gpt-5-4`
   * `AkshayCoder48/gpt-5-5`
   * `AkshayCoder48/gpt-5-6-luna`
-  * `AkshayCoder48/gpt-5.4-mini-no-login`
   * `AkshayCoder48/gpt-5.6-sol`
   * `AkshayCoder48/grok-4-3`
   * `AkshayCoder48/grok-4-6`
+  * `AkshayCoder48/jollygen`
   * `AkshayCoder48/kimi-k3`
+  * `AkshayCoder48/minimax-m2.7`
   * `AkshayCoder48/prompt-to-art 💎`
-  * `AkshayCoder48/qwen`
   * `AkshayCoder48/qwen3-coder-480b`
-  * `Brybod123/bryllm-granite-4.2`
+  * `Brybod123/bryllm-deepseek-coder-v2`
+  * `Brybod123/bryllm-deepseek-r1-8b`
   * `Brybod123/bryllm-granite31-moe`
-  * `Brybod123/bryllm-nemotron-nano-4b`
-  * `Brybod123/bryllm-qwen35-08b`
-  * `Brybod123/bryllm-qwen35-2b`
+  * `Brybod123/bryllm-laguna-xs-21`
+  * `Brybod123/bryllm-nemotron-cascade-2`
+  * `Brybod123/bryllm-north-mini-code`
   * `Catniti/catniti-ai-agent`
   * `Catniti/command-a-plus`
   * `Catniti/gemini-4-carbon 💎`
@@ -347,6 +348,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `Catniti/nemotron-3.5-lightning`
   * `Creatneworld/catgpt-comic 💎`
   * `Creatneworld/lamplighter 💎`
+  * `Creatneworld/pen`
   * `Creatneworld/sirius-elevator-descent 💎`
   * `Davizigjojo/blazerrouter`
   * `Derlifed/retail-fastfood-interview-coach`
@@ -355,7 +357,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `Lorodn4x/deepseek-v4-pro 💎`
   * `MarcosFRG/deepseek-v4.1-flash-1017:paid 💎`
   * `MarcosFRG/qwen3.8-27b:paid 💎`
-  * `MarcosFRG/qwen4-35b-a3b 💎`
   * `Marcus-Mok-GH/pt-copperline`
   * `Marcus-Mok-GH/pt-emberforge`
   * `Marcus-Mok-GH/pt-fieldnote`
@@ -369,11 +370,9 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `Marcus-Mok-GH/pt-tidepool`
   * `Saauf/grok-4.20-fast`
   * `Saauf/laguna-xs-2.1`
+  * `Saauf/llama3.1-8B:ultrafast`
   * `Saauf/nemotron-3-ultra`
-  * `Saauf/nemotron-3.5-bolt`
   * `Saauf/nemotron-3.5-lightning`
-  * `Saauf/nemotron-3.5-super-vl`
-  * `YoannDev90/qwen3.7-flash`
   * `YoannDev90/vercel-nemotron-3.5-lightning:free`
   * `ZapGaming/gpt-oss-120b-ultrafast 💎`
   * `ZapGaming/llama3.1-8b-xturbo`
@@ -448,13 +447,13 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `cohere/command-a-plus 💎`
   * `command-a-plus 💎`
   * `command-a-plus-05-2026 💎`
+  * `community/AkshayCoder48/chat-model-reasoning`
   * `community/AkshayCoder48/claude-fable-5`
   * `community/AkshayCoder48/claude-opus-4-8`
   * `community/AkshayCoder48/claude-opus-5`
+  * `community/AkshayCoder48/claude-search`
   * `community/AkshayCoder48/claude-sonnet-5`
   * `community/AkshayCoder48/code-pair 💎`
-  * `community/AkshayCoder48/codestral-latest`
-  * `community/AkshayCoder48/deepseek-search`
   * `community/AkshayCoder48/deepseek-v4-pro`
   * `community/AkshayCoder48/free-clips 💎`
   * `community/AkshayCoder48/free-voice 💎`
@@ -462,19 +461,20 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/AkshayCoder48/gpt-5-4`
   * `community/AkshayCoder48/gpt-5-5`
   * `community/AkshayCoder48/gpt-5-6-luna`
-  * `community/AkshayCoder48/gpt-5.4-mini-no-login`
   * `community/AkshayCoder48/gpt-5.6-sol`
   * `community/AkshayCoder48/grok-4-3`
   * `community/AkshayCoder48/grok-4-6`
+  * `community/AkshayCoder48/jollygen`
   * `community/AkshayCoder48/kimi-k3`
+  * `community/AkshayCoder48/minimax-m2.7`
   * `community/AkshayCoder48/prompt-to-art 💎`
-  * `community/AkshayCoder48/qwen`
   * `community/AkshayCoder48/qwen3-coder-480b`
-  * `community/Brybod123/bryllm-granite-4.2`
+  * `community/Brybod123/bryllm-deepseek-coder-v2`
+  * `community/Brybod123/bryllm-deepseek-r1-8b`
   * `community/Brybod123/bryllm-granite31-moe`
-  * `community/Brybod123/bryllm-nemotron-nano-4b`
-  * `community/Brybod123/bryllm-qwen35-08b`
-  * `community/Brybod123/bryllm-qwen35-2b`
+  * `community/Brybod123/bryllm-laguna-xs-21`
+  * `community/Brybod123/bryllm-nemotron-cascade-2`
+  * `community/Brybod123/bryllm-north-mini-code`
   * `community/Catniti/catniti-ai-agent`
   * `community/Catniti/command-a-plus`
   * `community/Catniti/gemini-4-carbon 💎`
@@ -485,6 +485,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/Catniti/nemotron-3.5-lightning`
   * `community/Creatneworld/catgpt-comic 💎`
   * `community/Creatneworld/lamplighter 💎`
+  * `community/Creatneworld/pen`
   * `community/Creatneworld/sirius-elevator-descent 💎`
   * `community/Davizigjojo/blazerrouter`
   * `community/Derlifed/retail-fastfood-interview-coach`
@@ -493,7 +494,6 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/Lorodn4x/deepseek-v4-pro 💎`
   * `community/MarcosFRG/deepseek-v4.1-flash-1017:paid 💎`
   * `community/MarcosFRG/qwen3.8-27b:paid 💎`
-  * `community/MarcosFRG/qwen4-35b-a3b 💎`
   * `community/Marcus-Mok-GH/pt-copperline`
   * `community/Marcus-Mok-GH/pt-emberforge`
   * `community/Marcus-Mok-GH/pt-fieldnote`
@@ -507,11 +507,9 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/Marcus-Mok-GH/pt-tidepool`
   * `community/Saauf/grok-4.20-fast`
   * `community/Saauf/laguna-xs-2.1`
+  * `community/Saauf/llama3.1-8B:ultrafast`
   * `community/Saauf/nemotron-3-ultra`
-  * `community/Saauf/nemotron-3.5-bolt`
   * `community/Saauf/nemotron-3.5-lightning`
-  * `community/Saauf/nemotron-3.5-super-vl`
-  * `community/YoannDev90/qwen3.7-flash`
   * `community/YoannDev90/vercel-nemotron-3.5-lightning:free`
   * `community/ZapGaming/gpt-oss-120b-ultrafast 💎`
   * `community/ZapGaming/llama3.1-8b-xturbo`
@@ -544,9 +542,13 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/iotserver24/glm-5.3 💎`
   * `community/iotserver24/kimi-k3 💎`
   * `community/iotserver24/supercharge`
+  * `community/mhmdrizki803-boop/towers-byte-foundry`
+  * `community/mhmdrizki803-boop/towers-echo-support`
   * `community/mhmdrizki803-boop/towers-hexa-research`
   * `community/mhmdrizki803-boop/towers-nova-outreach`
   * `community/mhmdrizki803-boop/towers-pixel-bloom`
+  * `community/mhmdrizki803-boop/towers-signal-reports`
+  * `community/mikl-shortcuts/ministral-3`
   * `community/patbing/tower-researcher`
   * `community/patbing/tower-reviewer`
   * `community/patbing/tower-writer`
@@ -566,6 +568,8 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/rekty/towers-quill-co`
   * `community/rekty/towers-sky-brew-labs`
   * `community/rekty/towers-verdant-analytics`
+  * `community/scriptsnsenses-sys/gpt-6-luna:free`
+  * `community/sharktide/3D-agent`
   * `community/sharktide/azure-gpt-5.4-nano`
   * `community/sharktide/azure-mistral-large-4:azure:data-zone 💎`
   * `community/sharktide/azure-nemotron-3-ultra:data-zone`
@@ -590,7 +594,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/tomdacatto/gotcha-scout`
   * `community/tomdacatto/kimi-k3.1-pro 💎`
   * `community/tomdacatto/llama-3-70B-uncensored 💎`
-  * `community/tomdacatto/llama-3.1-8B`
+  * `community/tomdacatto/qwen-3.8-27B-fast`
   * `community/tomdacatto/tiered-health-router`
   * `community/tomdacatto/tower-fieldnotes`
   * `community/tomdacatto/tower-kitchen-table`
@@ -603,6 +607,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/vendouple/claude-opus-5.5:stable 💎`
   * `community/vendouple/claude-sonnet-5.5:stable 💎`
   * `community/vendouple/glm-5.3-flash`
+  * `community/vendouple/gpt-6-luna`
   * `community/vendouple/gpt-6-luna:stable 💎`
   * `community/vendouple/gpt-6.1-sol`
   * `community/vendouple/gpt-6.1-sol:stable 💎`
@@ -610,9 +615,14 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `community/vendouple/mimo-v2.6-pro 💎`
   * `community/voodoohop/catgpt-comic 💎`
   * `community/voodoohop/email-overview 💎`
+  * `community/xiaotian1171/atrium-civic-atlas`
+  * `community/xiaotian1171/atrium-clearclause`
   * `community/xiaotian1171/atrium-concierge`
+  * `community/xiaotian1171/atrium-fieldnotes`
+  * `community/xiaotian1171/atrium-loop-and-loom`
   * `community/xiaotian1171/atrium-mise-en-place`
   * `community/xiaotian1171/atrium-papertrail-bio`
+  * `community/xiaotian1171/atrium-soundpost`
   * `community/xiaotian1171/atrium-tinyfactory`
   * `community/zero2launch/gemini-3.6-flash 💎`
   * `d1.2 💎`
@@ -795,13 +805,17 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `meta/muse-spark-1.3 💎`
   * `meta/muse-spark-open`
   * `meta/muse-wonder-1.0 💎`
+  * `mhmdrizki803-boop/towers-byte-foundry`
+  * `mhmdrizki803-boop/towers-echo-support`
   * `mhmdrizki803-boop/towers-hexa-research`
   * `mhmdrizki803-boop/towers-nova-outreach`
   * `mhmdrizki803-boop/towers-pixel-bloom`
+  * `mhmdrizki803-boop/towers-signal-reports`
   * `microsoft/microsoft-decision-1`
   * `microsoft/microsoft-decision-1.1`
   * `midijourney`
   * `midijourney-large`
+  * `mikl-shortcuts/ministral-3`
   * `minimax`
   * `minimax-3`
   * `minimax-m2.5 💎`
@@ -962,6 +976,8 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `rekty/towers-sky-brew-labs`
   * `rekty/towers-verdant-analytics`
   * `respan/span-01-lite`
+  * `scriptsnsenses-sys/gpt-6-luna:free`
+  * `sharktide/3D-agent`
   * `sharktide/azure-gpt-5.4-nano`
   * `sharktide/azure-mistral-large-4:azure:data-zone 💎`
   * `sharktide/azure-nemotron-3-ultra:data-zone`
@@ -1009,7 +1025,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `tomdacatto/gotcha-scout`
   * `tomdacatto/kimi-k3.1-pro 💎`
   * `tomdacatto/llama-3-70B-uncensored 💎`
-  * `tomdacatto/llama-3.1-8B`
+  * `tomdacatto/qwen-3.8-27B-fast`
   * `tomdacatto/tiered-health-router`
   * `tomdacatto/tower-fieldnotes`
   * `tomdacatto/tower-kitchen-table`
@@ -1027,6 +1043,7 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `vendouple/claude-opus-5.5:stable 💎`
   * `vendouple/claude-sonnet-5.5:stable 💎`
   * `vendouple/glm-5.3-flash`
+  * `vendouple/gpt-6-luna`
   * `vendouple/gpt-6-luna:stable 💎`
   * `vendouple/gpt-6.1-sol`
   * `vendouple/gpt-6.1-sol:stable 💎`
@@ -1040,9 +1057,14 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
   * `x-ai/grok-4.7`
   * `xiaomi/mimo-v2.6-flash 💎`
   * `xiaomi/mimo-v2.6-pro 💎`
+  * `xiaotian1171/atrium-civic-atlas`
+  * `xiaotian1171/atrium-clearclause`
   * `xiaotian1171/atrium-concierge`
+  * `xiaotian1171/atrium-fieldnotes`
+  * `xiaotian1171/atrium-loop-and-loom`
   * `xiaotian1171/atrium-mise-en-place`
   * `xiaotian1171/atrium-papertrail-bio`
+  * `xiaotian1171/atrium-soundpost`
   * `xiaotian1171/atrium-tinyfactory`
   * `z-ai/glm-5.2 💎`
   * `z-ai/glm-5.3`
@@ -1056,10 +1078,8 @@ Leverage top-tier LLMs for prompt expansion, dynamic tagging, or scriptwriting i
 Text-to-speech, music generation, and audio transcription.
 * **Supported Models:**
   * `Catniti/fish-audio-s2.1-pro 💎`
-  * `Catniti/whisper-large-v3`
   * `Catniti/whisper-large-v3-turbo`
   * `Saauf/whisper-large-v3`
-  * `Saauf/whisper-large-v3-turbo`
   * `assemblyai-pro 💎`
   * `assemblyai-u2 💎`
   * `assemblyai-u3-pro 💎`
@@ -1072,11 +1092,8 @@ Text-to-speech, music generation, and audio transcription.
   * `assemblyai/universal-3.5-pro 💎`
   * `audio-cleanup 💎`
   * `community/Catniti/fish-audio-s2.1-pro 💎`
-  * `community/Catniti/whisper-large-v3`
   * `community/Catniti/whisper-large-v3-turbo`
   * `community/Saauf/whisper-large-v3`
-  * `community/Saauf/whisper-large-v3-turbo`
-  * `community/fcfngor-ui/multilingual-tts`
   * `community/sharktide/tts-1-hd:azure 💎`
   * `community/sharktide/tts-1:azure 💎`
   * `csm 💎`
@@ -1110,7 +1127,6 @@ Text-to-speech, music generation, and audio transcription.
   * `elevenlabs/voice-isolator 💎`
   * `elevenmusic 💎`
   * `fal-ai/stable-audio-3/medium 💎`
-  * `fcfngor-ui/multilingual-tts`
   * `fish-audio-s2.1-pro 💎`
   * `fish-audio/s2.1-pro 💎`
   * `flash 💎`
